@@ -1,0 +1,17 @@
+@if (row) {
+  <div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h4>Detail</h4>
+      <a [routerLink]="'/list'" class="btn btn-outline-secondary btn-sm">Back</a>
+    </div>
+
+    <div class="card p-3">
+      @for (h of headers; track h) {
+        <div class="mb-2 row">
+          <div class="col-3 fw-semibold">{{ h }}</div>
+          <div class="col">{{ row[h] }}</div>
+        </div>
+      }
+    </div>
+  </div>
+}
